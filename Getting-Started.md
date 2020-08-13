@@ -2,6 +2,8 @@
 
 ## Logging in
 
+![Login Screenshot](login.png)
+
 ## Getting around
 
 ## Your first fight!
